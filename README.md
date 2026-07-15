@@ -1,1 +1,1 @@
-it is a chcolate sales analysis in tableau desktop
+It is a chcolate sales analysis in tableau desktop
